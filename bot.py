@@ -3,7 +3,7 @@ import os, requests
 KEY = os.environ["RIOT_KEY"]
 HOOK = os.environ["DISCORD_WEBHOOK"]
 MSG = os.environ.get("MESSAGE_ID", "")
-PLAYERS = [("Nazwa1", "EUW"), ("Nazwa2", "EUW")]  # Riot ID: nazwa + tag
+PLAYERS = [("Exizt", "2137"), ("Monox", "Monox"),("Stargazing", "unI"), ("ROGALLL", "ZAC")]  # Riot ID: nazwa + tag
 H = {"X-Riot-Token": KEY}
 TIERS = ["IRON","BRONZE","SILVER","GOLD","PLATINUM","EMERALD","DIAMOND"]
 DIVS = {"IV":0,"III":1,"II":2,"I":3}
